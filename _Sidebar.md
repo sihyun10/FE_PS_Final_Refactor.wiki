@@ -5,7 +5,7 @@
 * [코드 작성 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Convention)
 * [커밋 작성 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Commit-Convention)
 ## 미팅로그
-* [05.25](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.24)
+* [05.24](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.24)
 * [05.25](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.25)
 * 05.26
 * 05.30
