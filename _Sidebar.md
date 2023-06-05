@@ -7,7 +7,7 @@
 ## 미팅로그
 * [05.24](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.24)
 * [05.25](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.25)
-* 05.26
+* [05.26](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.26)
 * 05.30
 * 06.01
 * 06.02
