@@ -7,7 +7,14 @@
 * [PM 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/PM-Convention)
 * [코드 작성 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Convention)
 * [커밋 작성 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Commit-Convention)
+## 코드 리뷰
+* 디렉토리 설계
+* 전역 상태 관리
+* [코드리뷰 예시](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EC%98%88%EC%8B%9C)
 ## 리팩토링 내용
+* 디렉토리 정리 및 재분류
+* 데이터 컴포넌트에 뿌려주기
+* [리팩토링 예시](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%98%88%EC%8B%9C)
 ## 미팅로그
 * [05.24](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.24)
 * [05.25](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.25)
