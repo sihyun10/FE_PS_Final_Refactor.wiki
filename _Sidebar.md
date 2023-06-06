@@ -22,3 +22,4 @@
 * 05.30
 * 06.01
 * 06.02
+* [06.06](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/06.06)
