@@ -29,8 +29,8 @@
 <summary>
 컨벤션
 </sumaary>
-<ui>
+<ul>
 <li>컨벤션 내용</li>
 <li>컨벤션을 정한 이유</li>
-</ui>
+</ul>
 </details>
