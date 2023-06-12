@@ -15,6 +15,9 @@
 * 디렉토리 정리 및 재분류
 * 데이터 컴포넌트에 뿌려주기
 * [리팩토링 예시](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%98%88%EC%8B%9C)
+## 회고
+* 권오성
+* 이시현
 ## 미팅로그
 * [05.24](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.24)
 * [05.25](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/05.25)
