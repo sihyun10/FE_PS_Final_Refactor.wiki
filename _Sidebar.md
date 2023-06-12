@@ -28,6 +28,7 @@
 <details>
 <summary>
 컨벤션
-이유
 </sumaary>
+<p>컨벤션 내용</p>
+<p>컨벤션을 정한 이유</p>
 </details>
