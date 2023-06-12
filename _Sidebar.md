@@ -23,14 +23,3 @@
 * 06.01
 * 06.02
 * [06.06](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/06.06)
-
-
-<details>
-<summary>
-컨벤션
-</sumaary>
-<ul>
-<li>컨벤션 내용</li>
-<li>컨벤션을 정한 이유</li>
-</ul>
-</details>
