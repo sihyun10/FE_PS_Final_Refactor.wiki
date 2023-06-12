@@ -175,7 +175,7 @@ import { getResData } from '@/utils/getResData';
 const address = getResData("summary.newAddress");
 ```
 
-## 평가
+## 자체 평가
 
 몇가지 더 좋은 방향성지 않았을까 싶은 의문이 있다.
 
