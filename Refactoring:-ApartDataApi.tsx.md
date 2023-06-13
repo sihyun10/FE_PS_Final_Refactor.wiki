@@ -54,7 +54,9 @@ const ApartData = (adress: string) => {
 const ApartData = (adress: string) => {
   return KakaoSearchApi(adress).then((documents) => {
     if (documents !== null) {
-    ...
+
+    ... //중간 생략
+
 ```
 
 ```ts
@@ -63,7 +65,9 @@ const ApartData = async (address: string) => {
   const documents = await KakaoSearchApi(address);
 
   if (documents !== null) {
-  ...
+
+  ... //중간 생략
+
 ```
 
 그리고 아래의 코드는 `try-catch`문으로 수정했다.  
@@ -72,7 +76,7 @@ const ApartData = async (address: string) => {
 ```ts
 // 바뀌기 전
 
-  ...
+  ... //중간 생략
 
   return Promise.all(
     pastDates.map((yyyymm) => {
@@ -100,7 +104,7 @@ const ApartData = async (address: string) => {
 ```ts
 // 바뀐 코드
 
-  ...
+  ... //중간 생략
 
   await Promise.all(
     pastDates.map(async (yyyymm) => {
@@ -134,7 +138,7 @@ const ApartData = async (address: string) => {
 
   if (documents !== null) {
 
-    ...
+    ... //중간 생략
 
     await Promise.all(
       pastDates.map(async (yyyymm) => {
