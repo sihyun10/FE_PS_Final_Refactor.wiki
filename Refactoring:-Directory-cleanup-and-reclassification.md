@@ -9,8 +9,8 @@
 ## 어떻게 바꾸기로 했는가?
 
 - 테이블 columns파일들 각각의 테이블에 통합
-- style.ts로 css 분리가 안되어있는 파일들 분리
 - 시세, 입지 테이블도 Table 컴포넌트에 작성
+- style.ts로 css 분리가 안되어있는 파일들 분리
 - 파일, 컴포넌트 이름 변경, import/export 변수 이름 통일
 - common 디렉토리 정리하고 재분류
 - 필요없는 파일이나 컴포넌트가 있으면 삭제
@@ -18,13 +18,52 @@
 
 ## 리팩토링 과정
 
-1. src>components>Table>EulTable, GapTable 폴더에 있는 columns 파일들을 각각의 테이블 파일에 다 합치는 작업
+**1. src>components>Table>EulTable, GapTable 폴더에 있는 columns 파일들을 각각의 테이블 파일에 다 합치는 작업**
 
-2.  '갑구, 을구, 등기부요약' 테이블만 src>components>Table 에 있었는데, 시세파트 부분의 테이블도 생성함.
+```
+├── src  
+│   ├── 📁components  
+│       └── 📁Table  
+│          └── 📁EulTable   
+|            └── columns.tsx  
+|            └── columns1.tsx  
+|            └── columns2.tsx  
+|            └── columns3.tsx  
+│          └── 📁GapTable  
+|            └── columns.tsx  
+|            └── columns1.tsx 
+```
 
-3.  src>pages>Pra>PraPrice.tsx 파일에서 시세파트 부분 테이블을 분리하면서 styled 부분도 수정함.
+columns 파일들이 따로따로 있는거보다 각각의 테이블에 columns가 있는게 더 파악하기 쉽기에 columns 파일들을 삭제 후, 각각의 테이블 파일에다가 합쳤습니다.
 
-4.  style.ts 파일로 나눈 부분도 있고, 나눠지지 않은 부분이 있었는데. 코드는 코드대로 스타일은 스타일대로 가독성을 높이고자 분리함. (하지만 스타일이 짧은 파일도 있었음 => 이 부분은 나눠야할까?? 고민하여 건드리지않음)
+<br>
+
+**2.  '갑구, 을구, 등기부요약' 테이블만 src>components>Table 에 있었는데, '시세, 입지' 테이블도 생성함.**
+
+```
+├── src  
+│   ├── 📁components  
+│       └── 📁Table  
+│          └── 📁EulTable // 을구    
+│          └── 📁GapTable // 갑구  
+│          └── 📁PdfSummary // 등기부요약  
+// 추가한 부분
+│          └── 📁Location // 입지  
+│          └── 📁MarketPrice // 시세  
+```
+
+Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테이블들을 다 Table 컴포넌트에서 관리하고 있습니다.  
+하지만, 입지와 시세 부분의 페이지에 해당하는 테이블들은 각각 따로 관리되어져 있었기 때문에  
+사이트에서 쓰이고 있는 테이블들은 Table 컴포넌트에서 한꺼번에 볼 수 있으면 좋기 때문에 이렇게 수정하였습니다.
+
+<br>
+
+**3.  style.ts로 css 분리가 안되어있는 파일들 분리**
+
+
+
+style.ts 파일로 나눠진 부분도 있었고, 나눠지지 않은 부분이 있었습니다.  
+따라서, 우리가 정한 컨벤션에 따라 style 부분은 style.ts 파일로 구분해 분리하였습니다.
 
 
 ## 리팩토링 결과
