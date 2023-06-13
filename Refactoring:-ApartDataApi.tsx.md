@@ -1,7 +1,7 @@
 ## 기존 코드
 
-아래는 ApartDataAPi.tsx 의 코드 일부로, 아파트 시세 데이터를 받아오는 로직이다.
-상세한 설명은 코드리뷰()를 참고.
+아래는 ApartDataAPi.tsx 의 코드 일부로, 아파트 시세 데이터를 받아오는 로직이다.   
+전체 코드 및 로직에 대한 상세한 설명은 코드리뷰()를 참고.
 
 ```ts
 const ApartData = (adress: string) => {
