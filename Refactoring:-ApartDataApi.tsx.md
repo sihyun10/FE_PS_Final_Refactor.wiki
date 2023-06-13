@@ -7,20 +7,8 @@
 const ApartData = (adress: string) => {
   return KakaoSearchApi(adress).then((documents) => {
     if (documents !== null) {
-      const pastDates = getPastDates(1);
 
-      const Bcode = documents.address.b_code;
-      const lawCityNumber = Bcode.slice(0, 5);
-      const lawSectionNumber = parseInt(Bcode.slice(5, 10), 10);
-      const roadNumber = documents.road_address.main_building_no.padStart(
-        5,
-        "0"
-      );
-
-      const results: { [key: string]: any } = {
-        filterDATA: {},
-        originalDATA: {},
-      };
+    ... //중간 생략
 
       return Promise.all(
         pastDates.map((yyyymm) => {
@@ -50,11 +38,11 @@ const ApartData = (adress: string) => {
 
 ## 왜 바꾸려고 했는가?
 
-- `then` 메서드가 여러번 사용되어 가독성이 좋지 않고, 들여쓰기가 깊어져서 이를 개선하고자 했다.
+`then` 메서드가 여러번 사용되어 가독성이 좋지 않고, 들여쓰기가 깊어져서 이를 개선하고자 했다.
 
 ## 어떻게 바꾸기로 했는가?
 
-- `async/await`를 사용하여 `try-catch` 문으로 수정하면 `then` 메서트가 줄어들면서 가독성이 좋아질 것이라 판단했다.
+`async/await`를 사용하여 `try-catch` 문으로 수정하면 `then` 메서트가 줄어들면서 가독성이 좋아질 것이라 판단했다.
 
 ## 리팩토링 과정
 
