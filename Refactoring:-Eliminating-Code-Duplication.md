@@ -59,7 +59,7 @@ utils 디렉토리에 위의 로직을 토대로 `getResData` 함수로 만들�
 ```ts
 const getResData = (path: string) => {
 
- ...
+ ... //중간 생략
 
     const responseData = currentItem.data.path;
     return responseData;
@@ -75,7 +75,7 @@ const getResData = (path: string) => {
 ```ts
 const getResData = (path: string) => {
 
- ...
+ ... //중간 생략
 
     const responseData = eval(`currentItem.data.${path}`);
     return responseData;
@@ -88,7 +88,7 @@ const getResData = (path: string) => {
 ```ts
 const getResData = (path: string) => {
 
- ...
+ ... //중간 생략
 
     const datapath = path
       .split(".")
@@ -144,7 +144,7 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { useDataStore } from "@/store/DataStore";
 
-...
+... //중간 생략
 
 const { id } = useParams();
 const { responseItems } = useDataStore();
@@ -170,7 +170,7 @@ useEffect(() => {
 // 바뀐 코드
 import { getResData } from '@/utils/getResData';
 
-...
+... //중간 생략
 
 const address = getResData("summary.newAddress");
 ```
