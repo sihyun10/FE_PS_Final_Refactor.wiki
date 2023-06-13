@@ -112,7 +112,7 @@ const getResData = (path: string) => {
 import { useParams } from "react-router-dom";
 import { useDataStore } from "@/store/DataStore";
 
-export const getResData = (data: string) => {
+export const getResData = (path: string) => {
   const { id } = useParams();
   const { responseItems } = useDataStore();
 
@@ -122,7 +122,7 @@ export const getResData = (data: string) => {
   const parsedId: number = +id;
   const currentItem: any = responseItems.find((item) => item.id === parsedId);
   if (currentItem) {
-    const datapath = data
+    const datapath = path
       .split(".")
       .reduce((obj, key) => obj?.[key], currentItem.data);
     const responseData = datapath;
