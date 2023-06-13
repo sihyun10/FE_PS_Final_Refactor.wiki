@@ -60,10 +60,27 @@ Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테�
 
 **3.  style.ts로 css 분리가 안되어있는 파일들 분리**
 
+```
+├── src  
+│   ├── 📁pages  
+│       └── 📁Home  
+│          └── index.tsx    
+│          └── style.ts 
+│       └── 📁MyReviews  
+│          └── index.tsx    
+│          └── style.ts  
+│       └── 📁NotFound  
+│          └── index.tsx    
+│          └── style.ts   
+│       └── 📁Upload  
+│          └── index.tsx    
+│          └── style.ts  
+```
+
+Home, MyReviews, NotFound, Upload 파일에서 style.ts로 스타일 코드를 따로 분리하였습니다.  
+우리의 코드 컨벤션 '**css 분리 규칙**'을 따르며, 통일성을 맞추기 위해서입니다.
 
 
-style.ts 파일로 나눠진 부분도 있었고, 나눠지지 않은 부분이 있었습니다.  
-따라서, 우리가 정한 컨벤션에 따라 style 부분은 style.ts 파일로 구분해 분리하였습니다.
 
 
 ## 리팩토링 결과
