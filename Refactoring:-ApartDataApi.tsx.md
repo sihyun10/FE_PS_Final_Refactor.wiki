@@ -22,12 +22,11 @@ const ApartData = (adress: string) => {
               if (filteredData.length > 0) {
                 results.filterDATA[yyyymm] = filteredData;
               }
-              return null; // 반환 값으로 null을 명시적으로 반환
+              return null;
             })
             .catch((error) => {
               console.log(error);
-
-              return null; // 반환 값으로 null을 명시적으로 반환
+              return null;
             });
         })
       ).then(() => results);
@@ -90,12 +89,11 @@ const ApartData = async (address: string) => {
           if (filteredData.length > 0) {
             results.filterDATA[yyyymm] = filteredData;
           }
-          return null; // 반환 값으로 null을 명시적으로 반환
+          return null;
         })
         .catch((error) => {
           console.log(error);
-
-          return null; // 반환 값으로 null을 명시적으로 반환
+          return null;
         });
     })
   ).then(() => results);
