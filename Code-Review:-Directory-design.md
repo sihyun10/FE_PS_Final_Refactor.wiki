@@ -192,7 +192,3 @@
 │       └── scrollToTop.tsx  
 │       └── getResData.ts  
 ```
-
-## 더 좋은 개선방안은?  
-
-## 해당 코드에 대한 감상은?
