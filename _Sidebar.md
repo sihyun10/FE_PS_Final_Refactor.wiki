@@ -1,7 +1,7 @@
 ## [Home](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki)
 ## 프로젝트 소개
 * [프로젝트 개요](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Project-Introduce)
-* 주요 기능 설명
+* [주요 기능 설명](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Main-Function-Explanation)
 * [api 명세](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/api-%EB%AA%85%EC%84%B8)
 ## 규칙
 * [PM 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/PM-Convention)
