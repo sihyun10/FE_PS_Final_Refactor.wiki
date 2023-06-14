@@ -11,6 +11,22 @@
 
 ## 지도와 로드뷰 표시
 
+Kakao 지도 api를 사용해, 지도와 로드뷰를 표시하고 있습니다.  
+지도의 중심좌표와 로드뷰의 위치가 바뀔때마다 해당 위치에 맞는 지도와 로드뷰를 표시해줍니다.  
+```typescript
+interface positionProps {
+  newLat: number;
+  newLng: number;
+}
+
+const Map = ({ newLat, newLng }: positionProps) => {
+  const [kakaoMap, setKakaoMap] = useState<any>(null);
+  const mapCenter = new window.kakao.maps.LatLng(newLat, newLng);
+```
+위와 같이 newLat, newLng 속성을 받아 mapCenter 지도의 중심좌표를 나타내줍니다.
+
+
+<br>
 
 ![image](https://github.com/sihyun10/FE_PS_Final_Refactor/assets/92582664/b9fa80d7-201b-4d71-907b-53d802815f7e)
 
@@ -19,17 +35,34 @@
 
 ### 1. 테이블
 
-테이블 기능 설명
+React Table 라이브러리를 사용해, 테이블을 구현하였고, 페이지마다 테이블이 사용되었기에 공용 컴포넌트로 만들었습니다. 
+```typescript
+export interface TableProps {
+  tableData: any[]; // 테이블에 표시할 데이터 배열
+  tableColumns: Column<any>[]; // 테이블에 표시할 컬럼 설정 배열
+  maxHeight?: string; // 테이블 높이 설정 (default: '200px')
+  disableScroll?: boolean; // 스크롤 제거 여부 (default: false 스크롤 있음)
+  width?: string[]; // 각 열의 너비값 배열 (tableColumns 배열의 순서와 일치해야함)
+  renderCell?: (value: string, column: any) => string | JSX.Element; // renderCell 함수 타입 추가
+}
+```
+이 공용 테이블을 가져다 사용할때, 위와 같은 속성들을 사용할 수 있습니다.
+
+<br>
 
 ![image](https://github.com/sihyun10/FE_PS_Final_Refactor/assets/92582664/7938f326-fdb5-4dcf-b65f-45127d939fe7)
 
 ### 2. 차트
 
-차트 기능 설명
+d3 차트 라이브러리를 사용해 구현되었고, area 차트는 쓰지 않고, dot 차트만 보여주고 있습니다.  
+세션 스토리지에 저장된 전역 데이터를 가져와 데이터 전처리를 한 뒤에 프랍스로 차트 컴포넌트에 주고 있습니다. 
+
+<br>
 
 ![image](https://github.com/sihyun10/FE_PS_Final_Refactor/assets/92582664/f6478a82-f925-4aa7-b8d7-25b8e89bf82e)
 
 
 ## 데이터의 전역상태관리
 
-데이터 전역상태 zustand 라이브러리를 사용해, 어떻게 관리하고 있는지에 대한 설명
+zustand 라이브러리를 사용해 전역 상태를 관리하는 store를 생성합니다.  
+zustand 라이브러리에서 제공하는 미들웨어 'persist'함수를 활용해 sessionStorage에 저장하고 있습니다. 따라서 브라우저 탭을 닫으면 스토리지가 초기화되도록 하였습니다. 
