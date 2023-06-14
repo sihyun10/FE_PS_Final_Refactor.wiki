@@ -1,6 +1,6 @@
 ## 기존 구조 설명
 
-
+기존의 디렉토리 구조에 대한 부분은 코드리뷰(https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-Directory-design) 이 부분을 참고하면 됩니다.
 
 ## 왜 바꾸려고 했는가?
 
