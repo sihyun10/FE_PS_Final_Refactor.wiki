@@ -169,4 +169,7 @@ const ApartData = async (address: string) => {
 
 ## 새롭게 알게 된 것
 
-`then` 메서드 대신 `try-catch` 문으로 작성하기
+- `then` 메서드 대신 `try-catch` 문으로 작성하기
+- Promise.all: 여러 개의 프로미스(Promise) 객체를 동시에 실행하고, 모든 프로미스가 성공적으로 완료될 때까지 기다리는 js 메서드.   
+Promise.all은 배열 형태로 여러 개의 프로미스를 전달받고, 모든 프로미스가 성공적으로 완료될 때까지 기다린다.   
+그리고 모든 프로미스가 성공적으로 완료되었을 때 .then()을 실행한다.
