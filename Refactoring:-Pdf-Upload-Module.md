@@ -153,6 +153,7 @@ onClose={() => setUploadErrorModalOpen(false)}
 
 {
   isUploading ? (
+    // 필요없는 div 래핑
     <div
       style={{
         display: "flex",
