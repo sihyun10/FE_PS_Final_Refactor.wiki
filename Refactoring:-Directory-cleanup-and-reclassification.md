@@ -183,7 +183,7 @@ const MarketPrice = () => {
 ## 리팩토링 결과
 
 이번 과정을 통해 다음과 같이 디렉토리가 변경되었다.  
-변경전의 디렉토리 구조는 디렉토리 코드리뷰() 참고
+변경전의 디렉토리 구조는 [디렉토리 코드리뷰](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-Directory-design) 참고
 
 ```
 ├── src   
