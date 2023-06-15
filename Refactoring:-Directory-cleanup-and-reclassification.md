@@ -1,6 +1,6 @@
 ## 기존 구조 설명
 
-기존의 디렉토리 구조에 대한 부분은 코드리뷰(https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-Directory-design) 이 부분을 참고하면 됩니다.
+기존의 디렉토리 구조에 대한 부분은 [코드리뷰](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-Directory-design)를 참고.
 
 ## 왜 바꾸려고 했는가?
 
@@ -53,7 +53,7 @@ Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테�
 하지만, 입지와 시세 부분의 페이지에 해당하는 테이블들은 각각 따로 관리되어져 있었기 때문에  
 사이트에서 쓰이고 있는 테이블들은 Table 컴포넌트에서 한꺼번에 볼 수 있으면 좋기 때문에 이렇게 수정하였습니다.
 
-### 3. style.ts로 css 분리가 안되어있는 파일들 분리**
+### 3. style.ts로 css 분리가 안되어있는 파일들 분리
 
 ```
 ├── src
