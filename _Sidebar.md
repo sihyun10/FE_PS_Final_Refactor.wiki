@@ -15,6 +15,7 @@
 * [중복되는 로직 제거](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Eliminating-code-duplication)
 * [ApartDataApi.tsx](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-ApartDataApi.tsx)
 * [불필요한 함수 래핑 제거](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Eliminate-unnecessary-function-wrapping)
+* [업로드 모듈](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Pdf-Upload-Module)
 * [CommonButton](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-CommonButton)
 ## 회고
 * [권오성](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/%EA%B6%8C%EC%98%A4%EC%84%B1-%ED%9A%8C%EA%B3%A0)
