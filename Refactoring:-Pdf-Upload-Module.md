@@ -230,6 +230,8 @@ const onDropFiles = (e: DragEvent<HTMLDivElement>) => {
 
 드래그 앤 드롭 방식으로 파일을 업로드 할 때, 파일을 드래그해서 영역 위에 올렸다가 파일을 드롭하지 않고 그냥 취소해도 계속 드래그 영역이 활성화되어 있는 문제를 발견했다.
 
+![ezgif-3-75b7984d0b](https://github.com/sihyun10/FE_PS_Final_Refactor/assets/94879006/01c8477b-2d4a-464d-9584-5c0d89fa58d4)
+
 `dragLeave` 함수에서 `isDragging` 상태를 true로 세팅하는 코드가 원인이었다.  
 이를 제거하여 문제를 해결했다.
 
