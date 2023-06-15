@@ -16,7 +16,7 @@
 ### 1. api > UploadApi
 
 `axios.create`함수를 통해 axios 인스턴스를 생성하고 이를 export하고 있다.  
-`baseURL`은 `constants`에 상수로 선언하고 이를 불러와 사용하고 있다.
+`baseURL`은 `constants`에서 상수로 선언하고 이를 불러와 사용하고 있다.
 
 ```ts
 const createAxiosInstance = () => {
@@ -33,8 +33,11 @@ const createAxiosInstance = () => {
 
 응답 인터셉터를 등록하였는데, 응답 성공 시 콜백함수는 별도로 등록하지 않고 오류가 발생하면` handleRetry` 함수를 통해 재시도를 한다.  
 최대 재시도 횟수는 3회.
+```ts
+instance.interceptors.response.use(undefined, handleRetry)
+```
 
-### 2. api > ApartDataApi, KakaoSearchApi
+### 2. api > ApartDataApi
 
 `ApartData`는 아파트 시세 정보를 받아온다.  
 이를 위해 `getPastDates`, `fetchData`, `KakaoSearchApi` 함수를 호출하여 사용한다.
@@ -101,6 +104,7 @@ const getPastDates = (years: number) => {
 ```ts
 // ApartData
 
+...
 
 if (documents !== null) {
   const pastDates = getPastDates(1);
@@ -113,7 +117,7 @@ if (documents !== null) {
     const roadNumber = documents.road_address.main_building_no.padStart(5, '0');
     const results: { [key: string]: any } = { filterDATA: {}, originalDATA: {} };
 
-  // 중간 생략
+...
 
 ```
 
@@ -144,7 +148,7 @@ return Promise.all(
 ```ts
 const fetchData = async (lawCityNumber: string, yyyymm: string, pageNo = 1): Promise<any[]> => {
 
-  // 중간 생략
+...
 
   try {
     const response = await axios.post('https://www.mollyteam.shop/api/proxy', proxyReqDTO);
@@ -161,13 +165,15 @@ const fetchData = async (lawCityNumber: string, yyyymm: string, pageNo = 1): Pro
 
     return responseData;
 
-  // 중간 생략
+...
+
 ```
 
 `responseData`에서 건물 번호와 읍면동 코드를 사용하여 시세 데이터를 필터링하여 `filteredData`로 저장.  
 필터링된 데이터를 results에 저장하여 반환한다.
 
 ```ts
+
 ...
 
 return Promise.all(
@@ -218,7 +224,8 @@ const uploadFileToServer = async (formData: FormData): Promise<any> => {
     const response = await instance.post('api/pdfupload', formData, {
       cancelToken: source.token,
 
-    // 중간 생략
+...
+
 ```
 
 업로드 버튼을 누르면 `onFileUpload`가 실행되면서 `uploadFileToServer`를 내부에서 호출하여 서버와 통신하고 받아온 데이터를 response 변수로 저장.  
@@ -240,7 +247,8 @@ const onFileUpload = async () => {
         const lastId = addResponseItem(fileName, { ...response.data, customData });
         setDataStoreId(lastId);
 
-  // 중간 생략
+...
+
 ```
 
 ### 4. store > DataStore
@@ -275,6 +283,7 @@ const useDataStore = create<DataStoreState>()(
       },
 
       // 중간 생략
+
     }),
     {
       // 세션 스토리지에 저장
@@ -302,7 +311,7 @@ const useDataStore = create<DataStoreState>()(
 const { id } = useParams();
 const { responseItems } = useDataStore();
 
-// 중간 생략
+...
 
 useEffect(() => {
   if (!id) {
@@ -357,6 +366,8 @@ PDF를 업로드하고 등기부 정보를 받아올 때 한 번,
 이렇게 총 3번의 서버 통신을 하고 있는데,  
 이 과정을 줄이고 더 효율적으로 받아올 수 있었을것 같다.
 본래 백엔드 서버에서 한번에 데이터를 받아오기로 했다가 중간에 계획이 급하게 변한 결과로 이런 과정을 거치게 된 것으로 보인다.
+
+## 리팩토링 해야 하는 것
 
 id를 체크하고 데이터를 찾는 로직이 컴포넌트마다 사용되고 있어서 코드의 낭비가 심한 것 같다.  
 계속 동일한 로직을 수행하면서 차이점은 상세 데이터의 경로 뿐이라서 대부분 중복되는 코드다.  
