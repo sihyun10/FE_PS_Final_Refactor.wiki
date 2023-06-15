@@ -9,8 +9,7 @@
 * [커밋 작성 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Commit-Convention)
 ## 코드 리뷰
 * [디렉토리 설계](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-Directory-design)
-* 전역 상태 관리
-* [코드리뷰 예시](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EC%98%88%EC%8B%9C)
+* [데이터 흐름](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-data-process)
 ## 리팩토링 내용
 * [디렉토리 정리 및 재분류](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Directory-cleanup-and-reclassification)
 * [중복되는 로직 제거](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Eliminating-code-duplication)
