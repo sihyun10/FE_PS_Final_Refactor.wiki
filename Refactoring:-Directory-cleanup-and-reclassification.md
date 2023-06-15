@@ -4,8 +4,6 @@
 
 ## 왜 바꾸려고 했는가?
 
-
-
 ## 어떻게 바꾸기로 했는가?
 
 - 테이블 columns파일들 각각의 테이블에 통합
@@ -13,43 +11,44 @@
 - style.ts로 css 분리가 안되어있는 파일들 분리
 - 파일, 컴포넌트 이름 변경, import/export 변수 이름 통일
 - common 디렉토리 정리하고 재분류
-- 필요없는 파일이나 컴포넌트가 있으면 삭제
-- PraDetail, PraPropertyInfo, PraPrice 리팩토링
+- Pra 디렉토리 재분류 및 파일들 이름 변경
+- Pdf 디렉토리 정리 및 이름 변경
+- 그 외 디렉토리 전반적으로 살펴보며 정리
 
 ## 리팩토링 과정
 
 **1. src>components>Table>EulTable, GapTable 폴더에 있는 columns 파일들을 각각의 테이블 파일에 다 합치는 작업**
 
 ```
-├── src  
-│   ├── 📁components  
-│       └── 📁Table  
-│          └── 📁EulTable   
-|            └── columns.tsx  
-|            └── columns1.tsx  
-|            └── columns2.tsx  
-|            └── columns3.tsx  
-│          └── 📁GapTable  
-|            └── columns.tsx  
-|            └── columns1.tsx 
+├── src
+│   ├── 📁components
+│       └── 📁Table
+│          └── 📁EulTable
+|            └── columns.tsx
+|            └── columns1.tsx
+|            └── columns2.tsx
+|            └── columns3.tsx
+│          └── 📁GapTable
+|            └── columns.tsx
+|            └── columns1.tsx
 ```
 
 columns 파일들이 따로따로 있는거보다 각각의 테이블에 columns가 있는게 더 파악하기 쉽기에 columns 파일들을 삭제 후, 각각의 테이블 파일에다가 합쳤습니다.
 
 <br>
 
-**2.  '갑구, 을구, 등기부요약' 테이블만 src>components>Table 에 있었는데, '시세, 입지' 테이블도 생성함.**
+**2. '갑구, 을구, 등기부요약' 테이블만 src>components>Table 에 있었는데, '시세, 입지' 테이블도 생성함.**
 
 ```
-├── src  
-│   ├── 📁components  
-│       └── 📁Table  
-│          └── 📁EulTable // 을구    
-│          └── 📁GapTable // 갑구  
-│          └── 📁PdfSummary // 등기부요약  
+├── src
+│   ├── 📁components
+│       └── 📁Table
+│          └── 📁EulTable // 을구
+│          └── 📁GapTable // 갑구
+│          └── 📁PdfSummary // 등기부요약
 // 추가한 부분
-│          └── 📁Location // 입지  
-│          └── 📁MarketPrice // 시세  
+│          └── 📁Location // 입지
+│          └── 📁MarketPrice // 시세
 ```
 
 Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테이블들을 다 Table 컴포넌트에서 관리하고 있습니다.  
@@ -58,23 +57,23 @@ Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테�
 
 <br>
 
-**3.  style.ts로 css 분리가 안되어있는 파일들 분리**
+**3. style.ts로 css 분리가 안되어있는 파일들 분리**
 
 ```
-├── src  
-│   ├── 📁pages  
-│       └── 📁Home  
-│          └── index.tsx    
-│          └── style.ts 
-│       └── 📁MyReviews  
-│          └── index.tsx    
-│          └── style.ts  
-│       └── 📁NotFound  
-│          └── index.tsx    
-│          └── style.ts   
-│       └── 📁Upload  
-│          └── index.tsx    
-│          └── style.ts  
+├── src
+│   ├── 📁pages
+│       └── 📁Home
+│          └── index.tsx
+│          └── style.ts
+│       └── 📁MyReviews
+│          └── index.tsx
+│          └── style.ts
+│       └── 📁NotFound
+│          └── index.tsx
+│          └── style.ts
+│       └── 📁Upload
+│          └── index.tsx
+│          └── style.ts
 ```
 
 Home, MyReviews, NotFound, Upload 파일에서 style.ts로 스타일 코드를 따로 분리하였습니다.  
@@ -82,11 +81,127 @@ Home, MyReviews, NotFound, Upload 파일에서 style.ts로 스타일 코드를 �
 
 <br>
 
-**4. 파일, 컴포넌트 이름 변경, import/export 변수 이름 통일**
+### 4. 파일, 컴포넌트 이름 변경, import/export 변수 이름 통일
 
+`PraUpload.tsx` 파일은 내부에서 `PRA` 컴포넌트를 선언하고 export 하고 있다.
 
+```ts
+// PraUpload.tsx
+const PRA = () => {
+  return (
+
+    // 중간 생략
+
+  );
+};
+export default PRA;
+```
+
+하지만 import해서 컴포넌트로 사용할 때는 `Pra`로 선언하여 사용하고 있다.
+
+```ts
+// App.tsx
+import Pra from "./pages/Pra/PraUpload";
+```
+
+같은 사례로,  
+`UploadPDF.tsx` 파일의 컴포넌트 이름은 `UplodPDF`.  
+(오타로 보인다)  
+import해서 사용할 때는 `Upload`라고 지정하고 있다.
+
+```ts
+const UplodPDF = () => {
+  // 중간 생략
+};
+
+export default UplodPDF;
+```
+
+```ts
+import Upload from "../../components/Pdf/UploadPDF";
+```
+
+위의 사례들처럼 하나의 컴포넌트 코드인데 `파일명`, `컴포넌트 명`, `import/export 명`이 다른 경우가 종종 보인다.  
+하나의 대상에 다른 이름을 부여해 사용하면 헷갈리고, 컴포넌트를 찾기도 힘들어진다.
+`파일명`, `컴포넌트 명`, `import/export 명`을 통일하여 모두 같도록 리팩토링 했다.
+
+디렉토리 전체가 하나의 단일 모듈 또는 단일 컴포너트트로 취급되는 경우에는,  
+대표로 export되는 파일의 `파일명`은 `index.tsx`로 변경하고 `디렉토리 이름`을 `컴포넌트 명`으로 통일하였다.
+
+### 5. common 디렉토리 정리 및 재분류
+
+- 컴포넌트(+파일명)의 이름을 `Primary~` → `Common~` 으로 이름 변경하였다.  
+  리팩토링 이전에 `Primary~`라는 이름을 사용한 이유는 디폴트 컬러를 primary theme 컬러로 설정했기 때문인 것으로 보인다.  
+  하지만 컬러를 변경하여 사용할 수 있는 범용성있는 컴포넌트이고, 공용 컴포넌트라는 개념을 감암해서 보다 직관적인 이름으로 변경했다.
+- `CancelButton`, `LoadingBar`, `SpinnerButton`은 common 디렉토리에 있을 만한 컴포넌트가 아니라고 판단하고 PDF 디렉토리로 이동했다.  
+  위 세 컴포넌트는 pdf 디렉토리의 UploadPDF.tsx에서만 사용되고 있는 컴포넌트이기 때문에 공용 컴포넌트의 속성을 가지고 있다고 보기 어렵기 때문이다.
+  이 과정에서 `Cancel`이 `Cancle`로 오타난 상태로 사용되는 부분들을 발견하여 수정하였다.
+- `RadiusBox` 컴포넌트는 사용되지 않는 컴포넌트라서 삭제.
+
+### 6. Pra 디렉토리 재분류 및 파일들 이름 변경
+
+우선 PRA라는 용어가 직관적이지 않아 이를 개발자 입장에서 컴포넌트의 속성과 관련된 이름으로 변경하고 싶었고,  
+`pages > Pra` 디렉토리만 따로 만들어져 관리되고 있는 것이 통일성에서 어긋난다고 판단했다.
+
+`PraDetail`은 매물 요약 파트인데, detail이라는 키워드가 요약이라는 내용과 매칭되지 않아 이름을 변경했다.  
+Summary라고 이름을 바꾸면 PDF 요약부와 이름이 비슷해져서 헷갈릴까봐 `Overview`로 이름을 변경했다.  
+`components > Overview `디렉토리를 새로 생성하고 여기로 이동시켰다.
+
+`PraPrice`는 `MarketPrice`에서 래핑해서 return하고 있을 뿐이므로,  
+사실상 `PraPrice`가 시세 페이지나 다름없다.
+
+```ts
+// MarketPrice.tsx
+const MarketPrice = () => {
+  return (
+    <MarketPriceWrap>
+      <PraPrice />
+    </MarketPriceWrap>
+  );
+};
+```
+
+두 파일을 하나로 통합해서, 의미 없는 래핑을 없애고 코드의 유지 보수를 원활하게 했다.
+
+`PraUpload`는 등기부 업로드 페이지이다.  
+이름을 보다 직관적으로 `Upload`로 변경하고, pages 디렉토리로 이동시켰다.
+
+이렇게 재분류하고 텅 빈 Pra 디렉토리는 삭제하였다.
+
+### 7. Pdf 디렉토리 정리 및 이름 변경
+
+`components > Pdf` 디렉토리는 등기부등본 PDF 파일을 업로드 하는 모듈이 정리된 파일이다.  
+디렉토리의 이름을 `PdfUploadModule`로 보다 역할을 직관적으로 파악할 수 있는 이름으로 변경했다.
+
+대표 파일인` UploadPDF.tsx`는 `index.tsx`로 이름을 변경하여 디렉토리의 진입점이 되도록 했다.  
+그리고 파일 내의 컴포넌트 이름도 `PdfUploadModule`로 통일하였다.
+
+`components > Pdf > style` 디렉토리가 있는데, 딱 하나의 파일만 있을 뿐이라 내부의 파일을 `components > Pdf`로 이동하고 style 디렉토리는 삭제했다.  
+내부에 있던 `UploadPDFStyles.tsx`는 상기 3번의 style분리 리팩토링과 통일성을 위해 `style.ts`로 변경하였다.
+
+`PropertyInfo.tsx`는 업로드 모듈과 상관이 없으며, 오히려 `Overview(전 PraDetail)`에서 사용되고 있는 컴포넌트다.  
+때문에 `components > Overview`로 이동하였다.
+
+### 8. 그 외 디렉토리 전반적으로 살펴보며 정리
+
+- `assets` 디렉토리에 굳이 `Pdf` 디렉토리로 파일을 분류할 필요를 못 느끼겠다. 괜리 디렉토리 depth만 깊어지는 것 같아서 내부의 파일을 `assets`으로 옮기로 `Pdf` 디렉토리는 삭제.
+- `components > HomeComp`는 단순한 타이틀 텍스트 컴포넌트와 버튼 컴포넌트뿐이다. 다른 디렉토리들은 기능이나 역할로 분류가 되었는데, `HomeComp`는 컴포넌트가 배치되는 페이지로 분류되어 있는 경우라 분류 기준이 따로 논다. 컴포넌트도 단순해서 `pages`의 `Home.tsx`에 통합하였다. 이 과정에서 `HomeMunus` 컴포넌트는 `CommonButton`을 재사용하여 대체하였다.
 
 ## 리팩토링 결과
+
+이번 과정을 통해 다음과 같이 디렉토리가 변경되었다.  
+변경전의 디렉토리 구조는 디렉토리 코드리뷰() 참고
+
+```
+// 1차 리팩토링 디렉토리
+```
+
+추후 과정에서 `PdfUploadModule`을 리팩토링하면서 최종적으로 정리된 디렉토리 구조는 다음과 같다.  
+`PdfUploadModule`리팩토링 내용은 다음() 참고
+
+```
+// 최종 디렉토리
+```
 
 ## 자체 평가
 
