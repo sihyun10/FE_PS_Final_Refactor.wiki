@@ -193,7 +193,6 @@ const MarketPrice = () => {
 변경전의 디렉토리 구조는 디렉토리 코드리뷰() 참고
 
 ```
-```
 ├── src   
 │   ├── 📁api   
 │       └── ApartDataApi.tsx  
@@ -281,7 +280,6 @@ const MarketPrice = () => {
 │       └── constants.tsx  
 │       └── scrollToTop.tsx  
 │       └── getResData.ts  
-```
 ```
 
 추후 과정에서 `PdfUploadModule`을 리팩토링하면서 최종적으로 정리된 디렉토리 구조는 다음과 같다.  
