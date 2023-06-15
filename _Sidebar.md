@@ -12,7 +12,7 @@
 * [디렉토리 정리 및 재분류](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Directory-cleanup-and-reclassification)
 * [중복되는 로직 제거](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Eliminating-code-duplication)
 * [업로드 모듈](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Pdf-Upload-Module)
-* [ApartDataApi.tsx](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-ApartDataApi.tsx)
+* [ApartDataApi: 가독성 개선](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-ApartDataApi.tsx)
 * [UploadApi: 불필요한 래핑 제거](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Eliminate-unnecessary-function-wrapping)
 * [CommonButton](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-CommonButton)
 ## 회고
