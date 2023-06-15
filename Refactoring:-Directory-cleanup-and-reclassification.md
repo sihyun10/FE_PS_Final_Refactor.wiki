@@ -166,7 +166,7 @@ const MarketPrice = () => {
 `components > Pdf` 디렉토리는 등기부등본 PDF 파일을 업로드 하는 모듈이 정리된 파일이다.  
 디렉토리의 이름을 `PdfUploadModule`로 보다 역할을 직관적으로 파악할 수 있는 이름으로 변경했다.
 
-대표 파일인` UploadPDF.tsx`는 `index.tsx`로 이름을 변경하여 디렉토리의 진입점이 되도록 했다.  
+대표 파일인 `UploadPDF.tsx`는 `index.tsx`로 이름을 변경하여 디렉토리의 진입점이 되도록 했다.  
 그리고 파일 내의 컴포넌트 이름도 `PdfUploadModule`로 통일하였다.
 
 `components > Pdf > style` 디렉토리가 있는데, 딱 하나의 파일만 있을 뿐이라 내부의 파일을 `components > Pdf`로 이동하고 style 디렉토리는 삭제했다.  
