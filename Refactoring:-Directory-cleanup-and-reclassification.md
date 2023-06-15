@@ -182,8 +182,10 @@ const MarketPrice = () => {
 
 ## 리팩토링 결과
 
-이번 과정을 통해 다음과 같이 디렉토리가 변경되었다.  
 변경전의 디렉토리 구조는 [디렉토리 코드리뷰](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Code-Review:-Directory-design) 참고
+
+추후 과정에서 `PdfUploadModule`을 리팩토링하면서 최종적으로 정리된 디렉토리 구조는 다음과 같다.  
+[업로드 모듈 리팩토링](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Refactoring:-Pdf-Upload-Module) 참고
 
 ```
 ├── src   
@@ -273,13 +275,6 @@ const MarketPrice = () => {
 │       └── constants.tsx  
 │       └── scrollToTop.tsx  
 │       └── getResData.ts  
-```
-
-추후 과정에서 `PdfUploadModule`을 리팩토링하면서 최종적으로 정리된 디렉토리 구조는 다음과 같다.  
-`PdfUploadModule`리팩토링 내용은 다음() 참고
-
-```
-// 최종 디렉토리
 ```
 
 ## 자체 평가
