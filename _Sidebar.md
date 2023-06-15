@@ -1,6 +1,6 @@
 ## [Home](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki)
-## 기존 프로젝트 소개
-* [프로젝트 개요](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Project-Introduce)
+
+* [기존 프로젝트 소개](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Project-Introduce)
 
 ## 규칙
 * [PM 규칙](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/PM-Convention)
