@@ -138,7 +138,7 @@ import Upload from "../../components/Pdf/UploadPDF";
 
 `PraDetail`은 매물 요약 파트인데, detail이라는 키워드가 요약이라는 내용과 매칭되지 않아 이름을 변경했다.  
 Summary라고 이름을 바꾸면 PDF 요약부와 이름이 비슷해져서 헷갈릴까봐 `Overview`로 이름을 변경했다.  
-`components > Overview `디렉토리를 새로 생성하고 여기로 이동시켰다.
+`components > Overview`디렉토리를 새로 생성하고 이동시켰다.
 
 `PraPrice`는 `MarketPrice`에서 래핑해서 return하고 있을 뿐이므로,  
 사실상 `PraPrice`가 시세 페이지나 다름없다.
