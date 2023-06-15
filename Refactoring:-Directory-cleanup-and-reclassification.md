@@ -170,7 +170,7 @@ const MarketPrice = () => {
 그리고 파일 내의 컴포넌트 이름도 `PdfUploadModule`로 통일하였다.
 
 `components > Pdf > style` 디렉토리가 있는데, 딱 하나의 파일만 있을 뿐이라 내부의 파일을 `components > Pdf`로 이동하고 style 디렉토리는 삭제했다.  
-내부에 있던 `UploadPDFStyles.tsx`는 통일성을 위해 `style.ts`로 변경하였다.
+내부에 있던 `UploadPDFStyles.tsx`는 통일성을 위해 `style.ts`로 파일명을 변경하였다.
 
 `PropertyInfo.tsx`는 업로드 모듈과 상관이 없으며, 오히려 `Overview(전 PraDetail)`에서 사용되고 있는 컴포넌트다.  
 때문에 `components > Overview`로 이동하였다.
