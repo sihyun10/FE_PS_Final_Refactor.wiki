@@ -43,7 +43,7 @@ const Map = ({ newLat, newLng }: positionProps) => {
 
 ### 데이터의 시각화 (테이블, 차트)
 
-### 1. 테이블
+#### 1. 테이블
 
 React Table 라이브러리를 사용해, 테이블을 구현하였고, 페이지마다 테이블이 사용되었기에 공용 컴포넌트로 만들었습니다. 
 ```typescript
@@ -62,7 +62,7 @@ export interface TableProps {
 
 ![image](https://github.com/sihyun10/FE_PS_Final_Refactor/assets/92582664/7938f326-fdb5-4dcf-b65f-45127d939fe7)
 
-### 2. 차트
+#### 2. 차트
 
 d3 차트 라이브러리를 사용해 구현되었고, area 차트는 쓰지 않고, dot 차트만 보여주고 있습니다.  
 세션 스토리지에 저장된 전역 데이터를 가져와 데이터 전처리를 한 뒤에 프랍스로 차트 컴포넌트에 주고 있습니다. 
