@@ -40,7 +40,7 @@ const ApartData = (adress: string) => {
 
 ## 어떻게 바꾸기로 했는가?
 
-`async/await`를 사용하여 `try-catch` 문으로 수정하면 `then` 메서트가 줄어들면서 가독성이 좋아질 것이라 판단했다.
+`async/await`를 사용하여 `try-catch` 문으로 수정하면 `then` 메서드가 줄어들면서 가독성이 좋아질 것이라 판단했다.
 
 ## 리팩토링 과정
 
