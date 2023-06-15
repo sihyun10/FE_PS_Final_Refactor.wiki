@@ -99,8 +99,7 @@ import Pra from "./pages/Pra/PraUpload";
 ```
 
 같은 사례로,  
-`UploadPDF.tsx` 파일의 컴포넌트 이름은 `UplodPDF`.  
-(오타로 보인다)  
+`UploadPDF.tsx` 파일의 컴포넌트 이름은 `UplodPDF`.(오타)  
 import해서 사용할 때는 `Upload`라고 지정하고 있다.
 
 ```ts
