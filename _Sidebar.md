@@ -1,5 +1,4 @@
 ## [Home](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki)
-
 * [기존 프로젝트 소개](https://github.com/sihyun10/FE_PS_Final_Refactor/wiki/Previous-Project-Introduce)
 
 ## 규칙
