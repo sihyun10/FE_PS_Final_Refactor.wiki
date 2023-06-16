@@ -2,83 +2,90 @@
 ```
 ├── src   
 │   ├── 📁api   
-│       └── ApartDataApi.tsx  
-│       └── KakaoSearchApi.tsx  
+│       ├── ApartDataApi.tsx  
+│       ├── KakaoSearchApi.tsx  
 │       └── UploadApi.tsx   
 │   ├── 📁assets   
-│       └── 📁Pdf  
+│       ├── 📁Pdf  
 |            └── PdfLogo.svg // checkmark.svg, nextIcon.svg 이미지  
 │       └── NotFount_icon.png // centerMarker.png, logo.png 이미지  
 │   ├── 📁components   
-│       └── 📁Chart  
-|            └── PriceChart.tsx  
-|            └── PriceChartButton.tsx  
+│       ├── 📁Chart  
+|            ├── PriceChart.tsx  
+|            ├── PriceChartButton.tsx  
 |            └── index.tsx  
-
-│       └── 📁HomeComp  
-│          └── 📁HomeMenus  
-|            └── index.tsx  
-|            └── style.ts  
-│          └── 📁HomeTitle  
-|            └── index.tsx  
-|            └── style.ts  
-
-│       └── 📁Layout  
-│          └── 📁SideBar  
-|            └── RecentHistory.tsx  
-|            └── index.tsx  
-|            └── style.tsx  
-│          └── 📁Title  
-|            └── index.tsx  
-|            └── style.tsx  
-│          └── index.tsx  
-│          └── style.tsx  
-
-│       └── 📁Map  
-│          └── EstateAgentLists.tsx  
-│          └── FacilityLists.tsx  
-│          └── index.tsx  
-│          └── style.tsx  
-
-│       └── 📁Pdf  
-│          └── 📁style  
-|            └── UploadPDFStyles.tsx  
-│          └── DragAndDrop.tsx  
-│          └── PropertyInfo.tsx  
-│          └── UploadPDF.tsx  
-
-│       └── 📁Table  
-│          └── 📁EulTable   
-|            └── columns.tsx // columns1, columns2, columns3.tsx 파일  
-|            └── EulTable11.tsx // EulTable12, EulTable13, EulTable2.tsx 파일   
-│          └── 📁GapTable   
-|            └── GapTable1.tsx // GapTable2.tsx 파일  
-|            └── columns.tsx  // columns1.tsx 파일  
-│          └── 📁PdfSummary  
-|            └── PdfSummaryTable1.tsx // PdfSummaryTable3.tsx 파일  
-
+| 
+│       ├── 📁HomeComp  
+│            ├── 📁HomeMenus  
+|                 ├── index.tsx  
+|                 └── style.ts  
+│            └── 📁HomeTitle  
+|                 ├── index.tsx  
+|                 └── style.ts  
+| 
+│       ├── 📁Layout  
+│            ├── 📁SideBar  
+|                 ├── RecentHistory.tsx  
+|                 ├── index.tsx  
+|                 └── style.tsx  
+│            ├── 📁Title  
+|                 ├── index.tsx  
+|                 └── style.tsx  
+│            ├── index.tsx  
+│            └── style.tsx  
+| 
+│       ├── 📁Map  
+│            ├── EstateAgentLists.tsx  
+│            ├── FacilityLists.tsx  
+│            ├── index.tsx  
+│            └── style.tsx  
+| 
+│       ├── 📁Pdf  
+│            ├── 📁style  
+|                 └── UploadPDFStyles.tsx  
+│            ├── DragAndDrop.tsx  
+│            ├── PropertyInfo.tsx  
+│            └── UploadPDF.tsx  
+| 
+│       ├── 📁Table  
+│            └── 📁EulTable   
+|                 ├── columns.tsx // columns1, columns2, columns3.tsx 파일  
+|                 └── EulTable11.tsx // EulTable12, EulTable13, EulTable2.tsx 파일   
+│            └── 📁GapTable   
+|                 ├── GapTable1.tsx // GapTable2.tsx 파일  
+|                 └── columns.tsx  // columns1.tsx 파일  
+│            └── 📁PdfSummary  
+|                 └── PdfSummaryTable1.tsx // PdfSummaryTable3.tsx 파일  
+| 
 │       └── 📁common
-│          └── CancleButton.tsx  
-// 추가로 LoadingBar, PdfContainer, PrimaryButton, PrimaryModal, RadiusBox, SpinnerButton, Table.tsx 파일
-
+│            ├── CancleButton.tsx
+│            ├── LoadingBar.tsx 
+│            ├── PdfContainer.tsx   
+│            ├── PrimaryButton.tsx
+│            ├── PrimaryModal.tsx    
+│            ├── RadiusBox.tsx  
+│            ├── SpinnerButton.tsx  
+│            └── Table.tsx  
+│
+| 
 │   ├── 📁pages  
-│       └── 📁Detailed  
-│          └── Location.tsx // MarketPrice, PdfEul, PdfGap, PdfSummary.tsx 파일  
-│       └── 📁Pra  
-│          └── PraDetail.tsx  
-│          └── PraPrice.tsx  
-│          └── PraUpload.tsx  
-|       └── Home.tsx  
-|       └── MyReviews.tsx   
-|       └── NotFound.tsx   
-
+│        ├── 📁Detailed  
+│             └── Location.tsx // MarketPrice, PdfEul, PdfGap, PdfSummary.tsx 파일  
+│        ├── 📁Pra  
+│             ├── PraDetail.tsx  
+│             ├── PraPrice.tsx  
+│             └── PraUpload.tsx  
+|        ├── Home.tsx  
+|        ├── MyReviews.tsx   
+|        └── NotFound.tsx   
+| 
 │   ├── 📁store  
-│       └── DataStore.tsx   
-│       └── store.ts  
-
+│        ├── DataStore.tsx   
+│        └── store.ts  
+| 
 │   ├── 📁utils   
-│       └── constants.tsx  
-│       └── scrollToTop.tsx  
+│        ├── constants.tsx  
+│        └── scrollToTop.tsx  
 ```
 
 ## 기존 디렉토리의 코드 리뷰한 내용 
