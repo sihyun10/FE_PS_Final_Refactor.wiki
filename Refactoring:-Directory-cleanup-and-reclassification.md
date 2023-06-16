@@ -21,32 +21,61 @@
 
 ```
 ├── src
-│   ├── 📁components
-│       └── 📁Table
-│          └── 📁EulTable
-|            └── columns.tsx
-|            └── columns1.tsx
-|            └── columns2.tsx
-|            └── columns3.tsx
-│          └── 📁GapTable
-|            └── columns.tsx
-|            └── columns1.tsx
+│    ├── 📁components
+│         ├── 📁Table  
+│              ├── 📁EulTable   
+|                   ├── columns.tsx  
+|                   ├── columns1.tsx  
+|                   ├── columns2.tsx  
+|                   ├── columns3.tsx  
+|                   ├── EulTable11.tsx  
+|                   ├── EulTable12.tsx  
+|                   ├── EulTable13.tsx  
+|                   └── EulTable2.tsx   
+│              ├── 📁GapTable   
+|                   ├── columns.tsx
+|                   ├── columns1.tsx
+|                   ├── GapTable1.tsx  
+|                   └── GapTable2.tsx      
+│              └── 📁PdfSummary  
+|                   ├── PdfSummaryTable1.tsx
+|                   └── PdfSummaryTable3.tsx
 ```
 
-columns 파일들이 따로따로 있는거보다 각각의 테이블에 columns가 있는게 더 파악하기 쉽기에 columns 파일들을 삭제 후, 각각의 테이블 파일에다가 합쳤다.
+columns 파일들이 따로따로 있는거보다 각각의 해당되는 테이블에 columns가 있는게 더 파악하기 쉽기에 columns 파일들을 삭제 후, 각각의 테이블 파일에다가 합쳤다.  
+
+예를들어, `columns.tsx`파일은 `EulTable11.tsx` 파일에. `columns1.tsx`파일은 `EulTable12.tsx`파일에. `columns2.tsx`파일은 `EulTable13.tsx`파일에. `columns3.tsx`파일은 `EulTable2.tsx`파일에다가 합쳤다. 즉 각각의 테이블에서 쓰이고 있는 columns 부분을 테이블 파일에 합쳤다.  
+
+```
+├── src
+│    ├── 📁components
+│         ├── 📁Table  
+│              ├── 📁EulTable     
+|                   ├── EulTable11.tsx  
+|                   ├── EulTable12.tsx  
+|                   ├── EulTable13.tsx  
+|                   └── EulTable2.tsx   
+│              ├── 📁GapTable   
+|                   ├── GapTable1.tsx  
+|                   └── GapTable2.tsx      
+│              └── 📁PdfSummary  
+|                   ├── PdfSummaryTable1.tsx
+|                   └── PdfSummaryTable3.tsx
+```
+
 
 ### 2. '갑구, 을구, 등기부요약' 테이블만 src>components>Table 에 있었는데, '시세, 입지' 테이블을 재분류함.
 
 ```
 ├── src
-│   ├── 📁components
-│       └── 📁Table
-│          └── 📁EulTable // 을구
-│          └── 📁GapTable // 갑구
-│          └── 📁PdfSummary // 등기부요약
+│    ├── 📁components
+│         └── 📁Table
+│              ├── 📁EulTable // 을구
+│              ├── 📁GapTable // 갑구
+│              ├── 📁PdfSummary // 등기부요약
 // 재분류한 부분
-│          └── 📁Location // 입지
-│          └── 📁MarketPrice // 시세
+│              ├── 📁Location // 입지
+│              └── 📁MarketPrice // 시세
 ```
 
 Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테이블들을 다 Table 컴포넌트에서 관리하고 있다.  
@@ -57,19 +86,19 @@ Table 컴포넌트로 '을구, 갑구, 등기부요약' 페이지에 있는 테�
 
 ```
 ├── src
-│   ├── 📁pages
-│       └── 📁Home
-│          └── index.tsx
-│          └── style.ts
-│       └── 📁MyReviews
-│          └── index.tsx
-│          └── style.ts
-│       └── 📁NotFound
-│          └── index.tsx
-│          └── style.ts
-│       └── 📁Upload
-│          └── index.tsx
-│          └── style.ts
+│    ├── 📁pages
+│         ├── 📁Home
+│              ├── index.tsx
+│              └── style.ts
+│         ├── 📁MyReviews
+│              ├── index.tsx
+│              └── style.ts
+│         ├── 📁NotFound
+│              ├── index.tsx
+│              └── style.ts
+│         └── 📁Upload
+│              ├── index.tsx
+│              └── style.ts
 ```
 
 Home, MyReviews, NotFound, Upload 파일에서 style.ts로 스타일 코드를 따로 분리하였다.   
@@ -202,69 +231,69 @@ const MarketPrice = () => {
 │        └── nextIcon.svg  
 │
 │   ├── 📁components   
-│       ├── 📁Chart  
-|            ├── PriceChart.tsx  
-|            ├── PriceChartButton.tsx  
-|            └── index.tsx  
+│        ├── 📁Chart  
+|             ├── PriceChart.tsx  
+|             ├── PriceChartButton.tsx  
+|             └── index.tsx  
 │
-│       ├── 📁Layout  
-│            ├── 📁SideBar  
-|                 ├── RecentHistory.tsx  
-|                 └── index.tsx, style.ts  
-│            ├── 📁Title  
-|                 └── index.tsx, style.ts    
-│            └── index.tsx, style.ts  
+│        ├── 📁Layout  
+│             ├── 📁SideBar  
+|                  ├── RecentHistory.tsx  
+|                  └── index.tsx, style.ts  
+│             ├── 📁Title  
+|                  └── index.tsx, style.ts    
+│             └── index.tsx, style.ts  
 │
-│       ├── 📁Map  
-│            ├── index.tsx  
-│            └── style.ts   
+│        ├── 📁Map  
+│             ├── index.tsx  
+│             └── style.ts   
 │
-│       ├── 📁Overview  
-│            ├── OwnershipInfo.tsx
-│            ├── PropertyInfo.tsx  
-│            └── index.tsx
+│        ├── 📁Overview  
+│             ├── OwnershipInfo.tsx
+│             ├── PropertyInfo.tsx  
+│             └── index.tsx
 │
-│       ├── 📁PdfUploadModule  
-│            ├── 📁Buttons  
-|                 └── CancelButton.tsx, SpinnerButton.tsx  
-│            ├── 📁DragAndDrop  
-│                 └── index.tsx, style.ts  
-│            ├── 📁FileSelectInput  
-│                 └── index.tsx, style.ts  
-│            ├── 📁LoadingBar  
-│                 └── index.tsx, style.ts  
-│            ├── 📁UploadModals  
-│                 └── index.tsx, style.ts  
-│            └── index.tsx, style.ts  
+│        ├── 📁PdfUploadModule  
+│             ├── 📁Buttons  
+|                  └── CancelButton.tsx, SpinnerButton.tsx  
+│             ├── 📁DragAndDrop  
+│                  └── index.tsx, style.ts  
+│             ├── 📁FileSelectInput  
+│                  └── index.tsx, style.ts  
+│             ├── 📁LoadingBar  
+│                  └── index.tsx, style.ts  
+│             ├── 📁UploadModals  
+│                  └── index.tsx, style.ts  
+│             └── index.tsx, style.ts  
 │
-│       ├── 📁Table  
-│            ├── 📁EulTable   
-|                 └── EulTable11.tsx // EulTable12, EulTable13, EulTable2.tsx 파일   
-│            ├── 📁GapTable   
-|                 └── GapTable1.tsx // GapTable2.tsx 파일  
-│            ├── 📁PdfSummary  
-|                 └── PdfSummaryTable1.tsx // PdfSummaryTable3.tsx 파일  
-│            ├── 📁Location  
-|                 └── EstateAgentLists.tsx // FacilityLists.tsx 파일  
-│            ├── 📁MarketPrice  
-|                 └── MarketPriceTable2.tsx   
+│        ├── 📁Table  
+│             ├── 📁EulTable   
+|                  └── EulTable11.tsx // EulTable12, EulTable13, EulTable2.tsx 파일   
+│             ├── 📁GapTable   
+|                  └── GapTable1.tsx // GapTable2.tsx 파일  
+│             ├── 📁PdfSummary  
+|                  └── PdfSummaryTable1.tsx // PdfSummaryTable3.tsx 파일  
+│             ├── 📁Location  
+|                  └── EstateAgentLists.tsx // FacilityLists.tsx 파일  
+│             ├── 📁MarketPrice  
+|                  └── MarketPriceTable2.tsx   
 │
-│       └── 📁common  
-│            ├── CommonButton.tsx  
-│            ├── CommonModal.tsx  
-│            ├── PdfContainer.tsx  
-│            └── Table.tsx  
+│        └── 📁common  
+│             ├── CommonButton.tsx  
+│             ├── CommonModal.tsx  
+│             ├── PdfContainer.tsx  
+│             └── Table.tsx  
 │
 │   ├── 📁pages  
-│       ├── 📁Detailed  
-│            └── Location.tsx // MarketPrice, PdfEul, PdfGap, PdfSummary.tsx 파일  
-│       ├── 📁Home  
-│            └── index.tsx, style.ts  
-│       ├── 📁MyReviews  
-│            └── index.tsx, style.ts  
-│       ├── 📁NotFound  
-│            └── index.tsx, style.ts  
-│       └── 📁Upload  
+│        ├── 📁Detailed  
+│             └── Location.tsx // MarketPrice, PdfEul, PdfGap, PdfSummary.tsx 파일  
+│        ├── 📁Home  
+│             └── index.tsx, style.ts  
+│        ├── 📁MyReviews  
+│             └── index.tsx, style.ts  
+│        ├── 📁NotFound  
+│             └── index.tsx, style.ts  
+│        └── 📁Upload  
 │            └── index.tsx, style.ts   
 │
 │   ├── 📁store  
